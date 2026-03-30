@@ -1,16 +1,50 @@
-## Hi there 👋
+# 👋 Hi, I'm Muhammet Ali Karaca
 
-<!--
-**muhammetalikaraca/muhammetalikaraca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Management Information Systems student at Istanbul Gelisim University
+📱 Aspiring Android Developer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I am a Management Information Systems student based in Istanbul, Türkiye.
+I am focused on becoming a professional Android developer by building real-world mobile applications.
+
+Currently, I am learning Kotlin and modern Android development technologies and improving my skills through hands-on projects.
+
+---
+
+## 🛠️ Tech Stack
+
+* Kotlin
+* Android Studio
+* MVVM Architecture
+* Room Database
+* REST API (Retrofit)
+* Firebase
+
+---
+
+## 📱 Current Focus
+
+* Building Android apps
+* Learning Jetpack Compose
+* Improving problem-solving skills
+
+---
+
+## 📌 Projects
+
+* 📱 NoteApp (in progress)
+* 🌤️ Weather App (coming soon)
+* 💬 Chat App (planned)
+
+---
+
+## 📫 Contact
+
+* GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+⚡ *"I learn by building real projects."*
